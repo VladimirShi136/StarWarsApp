@@ -1,0 +1,76 @@
+# Android Studio
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetDropDown.xml
+/.idea/migrations.xml
+/.idea/kotlinc.xml
+/.idea/compiler.xml
+/.idea/gradle.xml
+/.idea/jarRepositories.xml
+/.idea/misc.xml
+/.idea/runConfigurations.xml
+/.idea/shelf/
+/.idea/.name
+
+# Build files
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.o
+*.so
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.lock
+
+# Keystore files (ваши ключи подписи)
+*.jks
+*.keystore
+key.properties
+
+# Kotlin Multiplatform
+.kotlin/
+
+# Navigation safe args
+/navigation/
+
+# Logs
+*.log
+
+# Local configuration file (важно!)
+local.properties
+
+# VS Code (если кто-то использует)
+.vscode/
+
+# Crashlytics
+com_crashlytics_export_strings.xml
+
+# Testing
+mockito-extensions/
+.verification/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/readme.md
